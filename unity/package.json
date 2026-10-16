@@ -1,6 +1,6 @@
 {
   "name": "dev.ladyluh.source2vrchat",
-  "displayName": "Source Avatar Setup (source2vrchat)",
+  "displayName": "Source2VRChat",
   "version": "1.0.0",
   "unity": "2022.3",
   "description": "Unity half of source2vrchat: sets up Garry's Mod / Source Filmmaker models converted by gma2blend as VRChat avatars.",
