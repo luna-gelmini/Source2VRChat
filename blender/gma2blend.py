@@ -212,8 +212,12 @@ def export_textures(addon_dir, out_dir):
             if not name.lower().endswith(".vtf") or stem.lower() in saved or stem.lower() not in wanted:
                 continue
             before = set(bpy.data.images.keys())
-            call_operator(bpy.ops.sourceio.vtf, filepath=os.path.join(folder, name),
-                          files=[{"name": name}], directory=folder + os.sep)
+            try:
+                call_operator(bpy.ops.sourceio.vtf, filepath=os.path.join(folder, name),
+                              files=[{"name": name}], directory=folder + os.sep)
+            except Exception as e:  # a VTF format SourceIO can't decode must not abort the whole addon
+                notes.append(f"skipped {stem}.vtf: SourceIO could not decode it ({e.__class__.__name__})")
+                continue
             for new in set(bpy.data.images.keys()) - before:
                 save(bpy.data.images[new], stem)
                 notes.append(f"converted {stem}.png, which SourceIO did not load")
