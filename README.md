@@ -1,4 +1,6 @@
-# source2vrchat
+# Source2VRChat
+
+![Source2VRChat](docs/header.png)
 
 Turn Garry's Mod / Source Filmmaker player models into VRChat avatars.
 
