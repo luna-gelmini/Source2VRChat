@@ -84,3 +84,7 @@ Things still left to you: PhysBones, expressions, visemes and toggles for bodygr
 
 MIT. SourceIO, lilToon and the VRChat SDK keep their own licenses. Make sure you are allowed to
 use the models you convert.
+
+## Support
+
+If this tool helps you, you can support me on [Ko-fi](https://ko-fi.com/luna_wolf).
